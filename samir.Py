@@ -1,214 +1,217 @@
-# qno 1
-# num= int (input("enter the number:"))
-# if num % 2 ==0:
-#     print ("even")
-# else :
-#      print ("odd")
-     
-     
-    # qno :2
-
-# char= input("enter a chracter:").lower()
-# if  char in "aeiou":
-#      print("vowel")
-# else:
-#     print ("consunsnt")
-    
-   
-    # qno:3
-# age = int(input ("enter the age "))
-# if age< 18:
-#     print("minor")
-# else:
-#     print ("adult")
-
-          
-    # Qno:4
-# marks=int(input ("enter the marks (0-100):"))
-# if marks >= 40:
-#   print ("pass")
-# else:
-#     print ("fail")
-
-     # Qno:5
-# a= int(input("enter the first number:"))
-# b= int(input("enter the second number:"))
-# c= int(input("enter the third number:"))
-# if a>=b and a>=c:
-#     print("largest:",a)
-# elif b>=a and b>=c:
-#     print("largest:",b)
-# else:
-#     print("largest:",c)
+# for i in range(1,6): 
+#  if i % 2 == 0:
+#      print ( f"number {i}is even .")
+#  else:
+#      print(f"number {i} is odd .")
     
     
-# qno:6
-# month=int(input("enter the month number(1-12): "))
-# if month == 1:
-#     print("jan")
-# elif month == 2:
-#     print(" feb")
-# elif month == 3:
-#     print(" mar")
-# elif month == 4:
-#     print("apr")
-# elif month == 5:
-#     print ("may")
-# elif month == 6:
-#     print ("jun")
-# elif month ==7:
-#     print("july")
-# elif month == 8 :
-#     print("aug")
-# elif month == 9:
-#     print("sep")
-# elif month == 10:
-#     print("oct")
-# elif month == 11 :
-#     print("nov")
-# else month == 12:
-#     print ("dec")
+# data = [10,20,30,40]
+# total = 0
+# for num in data:
+#     total+= num
+#     print (f"added{num}.remaining total is {total}. ")
+# print ("total sum is", total )
+
+
+# student_name=  ["Ram", "Hari", "Sita"] 
+# print("--- Email Greetings Generated ---")
+# for name in student_name:
+#     print(f"hi {name},your course approval is ready!")
+
+
+# chapter_pages=  [45, 30, 50, 40] 
+# print ("--- Book Chapter Summary ---")
+# for i pages in :
+
+
+# number=[4,5,3,2]
+# product=1
+# for num in number :
+#     product *= num
+# print ("the product of all number is ", product)
+
+
+# number=11
+# print(f"multiplication table of {number}:")
+# for i in range (1,11):
+#     print(f"{number} * {i} = {number}* {i}")
     
+
+# my_list=[4,5,3,2]
+# reverse_list=my_list[::-1]
+# print("reverse_list", reverse_list)
+
+
+# list1=[1,2,3,4,5] 
+# list2=[1,2,3,4,5] 
+# common_element=[]
+# for num in list1:
+#     if num in list2 :
+#         common_element.append(num)
+# print ("common_element:", common_element)
+
+
+# lst=[1,2,3,4] 
+# print(list[0],list[-1])
+
+
+# List= [1,2,3,4]
+# new_list= {list[0],list[1],list[3]}
+# print(new_list)
+
+
+# 12. Given list is [1,2,3,4,5] separate the elements into odd and even categories
+# list= [1,2,3,4,5]
+# odd=[]
+# even=[]
+# for num in list:
+#     if num %2==0:
+#        even.append(num)
+#     else:
+#         odd.append(num)
+# print("odd numbers:",odd)
+# print("even number",even)
+
+
+# # 13. Write a program to determine whether a given number is a prime number.
+# num=int(input("enter a number :"))
+
+# if num > 1 :
+#     for i in range(2,int (num** 0.5)+1):
+#         if num % i==0:
+#             print(num,"is not a prime number")
+#             break
+#         else:
+#             print(num,"is a prime number")
     
-   
-# qno7
-# salary= float (input ("enter the salary:"))
-# if salary > 50000:
-#     print("high")
-# elif salary> 30000:
-#     print ("medium")
-# else:
-#     print("low")
+# lst = [1, 2, 3, 4, "a", "b"]
+# int_list = []
+# str_list = []
 
-# qno 11
-# num = int (input("enter a number:"))
-# if num % 5==0 and %7==0:
-#     print ("divisible by 5 and 7")
-# else:
-#     print ("not divisible by 5 and 7")
+# for i in lst:
+#     if type(i) == int:
+#         int_list.append(i)
+#     else:
+#         str_list.append(i)
+
+# print(int_list)
+# print(str_list)
 
 
-# qno2
-# num= int(input("enter a number"))
-# if num >= 1 and num <=100:
-#     print("the number is between 1 and 100")
-# else :
-#     print("the number is not between 1 and 100")
+# s = input("Enter string: ")
+# digits = 0
+# letters = 0
 
-# qno 3
-# n= int (input("enter a number: "))
-# if n % 2 ==0:
-#     print("even")
-# else:
-#     print("odd")
+# for ch in s:
+#     if ch.isdigit():
+#         digits += 1
+#     elif ch.isalpha():
+#         letters += 1
+
+# print("Digits:", digits)
+# print("Letters:", letters)
 
 
-# qno4
-# marks= int (input("enter the marks :"))
-# if 90 <=marks <= 100:
-#     print("A+")
-# elif 80<= marks<=89:` `
-#     print("A")
-# elif 70<= marks <= 79 :
-#     print("B+")
-# elif 60<= marks <= 69 :
-#     print("B")
-# elif 50<= marks <= 59:
-#     print("C")
-# elif 0<= marks <40:
-#     print =("E")
-# else:
-#     print ("invalid marks")
-    
-    # qno 5
-
-# num1 = float(input("Enter first number: "))
-# num2 = float(input("Enter second number: "))
-# op = input("Enter operator (+, -, *, /): ")
-# if op == "+":
-#     print("Result =", num1 + num2)
-# elif op == "-":
-#     print("Result =", num1 - num2)
-# elif op == "*":
-#     print("Result =", num1 * num2)
-# elif op == "/":
-#     print("Result =", num1 / num2)
-# else:
-#     print("Invalid operator")
-
-#qno:6
-# age = int(input("Enter your age: "))
-
-# if age >= 18:
-#     print("Eligible for voting")
-# else:
-#     print("Not eligible for voting")
-
-# qno 8
-#  username = input("Enter username: ")
+# username = input("Enter username: ")
 # password = input("Enter password: ")
-# correct_username = "admin"
-# correct_password = "1234"
-# if username == correct_username:
-#     if password == correct_password:
-#         print("Login successful")
+
+# if len(username) >= 4 and len(password) >= 6:
+#     print("Valid")
+# else:
+#     print("Invalid")
+
+
+# n = int(input("Enter number: "))
+
+# if n % 2 == 0:
+#     print("Even")
+# else:
+#     print("Odd")
+
+
+# n = int(input("Enter number: "))
+# fact = 1
+
+# for i in range(1, n+1):
+#     fact *= i
+
+# print("Factorial =", fact)
+
+
+# for i in range(1, 9):
+#     for j in range(1, 11):
+#         print(i, "x", j, "=", i*j)
+#     print()
+
+
+# lst = [1, 2, 3, 4]
+
+# for i in lst:
+#     if i <= 2:
+#         print(i)
+
+
+# total = 0
+# for i in range(1, 101):
+#     if i % 2 != 0:
+#         total += i
+# print(total)
+
+
+# total = 0
+# for i in range(1, 101):
+#     if i % 2 == 0:
+#         total += i
+# print(total)
+
+
+# s = "python"
+
+# for ch in s:
+#     print(ch)
+
+
+# lst = [1, 2, 3, 4]
+# new = []
+
+# for i in lst:
+#     new.append(i*i)
+
+# print(new)
+
+
+# lst1 = [1, "a", 2.5]
+# lst2 = []
+
+# for i in lst1:
+#     lst2.append(type(i))
+
+# print(lst2)
+
+
+# for i in range(105, 6, -7):
+#     print(i, end=" ")
+
+
+# lst = [1,2,3,4,5,6]
+# even = 0
+# odd = 0
+
+# for i in lst:
+#     if i % 2 == 0:
+#         even += 1
 #     else:
-#         print("Wrong password")
-# else:
-#     print("Wrong username")
+#         odd += 1
+
+# print("Even:", even)
+# print("Odd:", odd)
 
 
-#qno9
-# num = int(input("Enter a number: "))
+s = "programming"
+result = ""
 
-# if num % 5 == 0:
-#     print("Number is divisible by 5")
-# else:
-#     print("Number is not divisible by 5")
+for ch in s:
+    if ch not in "aeiouAEIOU":
+        result += ch
 
-# qno 10
-# a = int(input("Enter first number: "))
-# b = int(input("Enter second number: "))
-# c = int(input("Enter third number: "))
-
-# if a == b and b == c:
-#     print("All numbers are equal")
-# elif a == b or b == c or a == c:
-#     print("Two numbers are equal")
-# else:
-#     print("All numbers are different")
-
-#Qno 11
-# p1 = input("Player 1 (rock/paper/scissors): ")
-# p2 = input("Player 2 (rock/paper/scissors): ")
-# if p1 == p2:
-#     print("It's a tie!")
-# else:
-#     if p1 == "rock":
-#         if p2 == "scissors":
-#             print("Player 1 wins!")
-#         else:
-#             print("Player 2 wins!")
-#     elif p1 == "paper":
-#         if p2 == "rock":
-#             print("Player 1 wins!")
-#         else:
-#             print("Player 2 wins!")
-#     elif p1 == "scissors":
-#         if p2 == "paper":
-#             print("Player 1 wins!")
-#         else:
-#             print("Player 2 wins!")
-#     else:
-#         print("Invalid move")
-
-#qno 12
-# current_floor = 5
-# pressed_floor = int(input("Enter floor number: "))
-
-# if pressed_floor > current_floor:
-#     print("Lift will go up")
-# elif pressed_floor < current_floor:
-#     print("Lift will go down")
-# else:
-#     print("Lift will stay")
+print(result)
